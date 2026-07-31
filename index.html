@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etch a Sketch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="title"><h1>SketchPad</h1></div>
+        <div class="contact">
+            <div class="Board"></div>
+            <div class="buttons">
+                <button>Black</button>
+                <button>Red</button>
+                <button>Blue</button>
+                <button>Orange</button>
+                <button>Eraser</button>
+                <button>Reset</button>
+            </div>
+            <div>
+                <input type="text"  value="16" placeholder="enter size of SketchPad" onchange="changeSize(this.value)">
+            </div>
+            <button>change size</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
